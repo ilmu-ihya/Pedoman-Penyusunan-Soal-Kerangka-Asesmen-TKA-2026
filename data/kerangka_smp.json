@@ -1,0 +1,179 @@
+[
+  {
+    "slug": "bahasa-indonesia",
+    "judul_halaman": "Kerangka Asesmen Tes Kemampuan Akademik Jenjang SMP/MTs/ Sederajat",
+    "jenjang": "SMP",
+    "kategori": "Mata Pelajaran Wajib",
+    "sumber_url": "https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/?jenis=mata-pelajaran-wajib&mapel=bahasa-indonesia",
+    "file_markdown": "kerangka/smp/bahasa-indonesia.md",
+    "definisi": "Sebagaimana TKA Bahasa Indonesia SD/MI/sederajat, TKA Bahasa Indonesia SMP/MTs/sederajat juga difokuskan pada keterampilan membaca",
+    "muatan": "Keterampilan membaca diujikan pada dua jenis teks, yaitu teks informasi dan teks fiksi.●Teks informasi merupakan teks yang berisi fakta, konsep, atau prosedur dari berbagai bidang atau topik yang berskala lokal, nasional, atau global. Teks informasi dapat berupa teks tunggal maupun teks jamak.●Teks fiksi merupakan cerita rekaan yang dapat bersifat faktual (sejarah/biografi) atau realisme dengan latar cerita konkret atau abstrak, tokoh berkarakter bulat, konflik tunggal atau jamak dengan penyelesaian tertutup, alur campuran, dan sudut pandang orang ketiga.Teks yang digunakan TKA memiliki karakteristik kosakata, kalimat, dan wacana sebagai berikut.●Karakteristik kosakata: kata umum, kata berimbuhan/konfiks, kata abstrak, makna denotatif, istilah teknis, makna konotatif konteks tertentu.●Karakteristik kalimat: jumlah kata per kalimat 5–9 kata, kalimat tunggal berbagai pola, kalimat majemuk setara.●Karakteristik wacana: kohesi penyulihan/substitusi, konjungsi antarparagraf perbandingan dan penekanan/intensifikasi, penggunaan tanda baca untuk mendukung deskripsi; panjang teks 200–250 kata (kecuali teks puisi).",
+    "kompetensi": "Aspek keterampilan membaca yang diukur adalah:●Mengidentifikasi informasi tersurat dalam teks;●Menyusun ulang, mengelompokkan, membuat ikhtisar, dan menyajikan kembali informasi tersurat dalam teks;●Mengidentifikasi dan menyimpulkan informasi tersirat dalam teks;●Menilai gagasan, fakta, atau opini dalam teks; dan●Menanggapi isi teks, merefleksi diri dengan tokoh atau kejadian, dan menanggapi bahasa penulis dalam teks.Aspek-aspek tersebut dikelompokkan ke dalam tiga kompetensi, yaitu:●**Pemahaman tekstual**, yaitu kemampuan untuk memahami informasi yang dikemukakan secara eksplisit, mengelompokkan, menyusun ulang, dan menyajikan kembali informasi secara eksplisit dari teks;●**Pemahaman inferensial**, yaitu kemampuan untuk menarik kesimpulan berdasarkan informasi yang tersirat dalam teks; dan●**Evaluasi dan apresiasi,** yaitu kemampuan untuk membuat penilaian terhadap ide, menanggapi teks secara emosional dan estetis dengan mempertimbangkan dampaknya terhadap perasaan, imajinasi, serta penggunaan bahasa oleh penulis.",
+    "jumlah_baris_matriks": 11,
+    "matriks_asesmen": [
+      {
+        "no": "1.",
+        "elemen_materi": "Pemahaman Tekstual",
+        "sub_elemen": "Mengidentifikasi penggunaan istilah dalam berbagai bidang.",
+        "kompetensi": "",
+        "batasan_catatan": ""
+      },
+      {
+        "no": "Mengidentifikasi objek dan/atau latar berdasarkan kosakata yang digunakan dalam teks fiksi atau nonfiksi.",
+        "elemen_materi": "",
+        "sub_elemen": "",
+        "kompetensi": "",
+        "batasan_catatan": ""
+      },
+      {
+        "no": "Mengidentifikasi informasi penting yang tersurat dalam teks.",
+        "elemen_materi": "",
+        "sub_elemen": "",
+        "kompetensi": "",
+        "batasan_catatan": ""
+      },
+      {
+        "no": "Menyusun kerangka atau bagan berdasarkan bagian-bagian penting dalam teks.",
+        "elemen_materi": "",
+        "sub_elemen": "",
+        "kompetensi": "",
+        "batasan_catatan": ""
+      },
+      {
+        "no": "2.",
+        "elemen_materi": "Pemahaman Inferensial",
+        "sub_elemen": "Menyimpulkan ide pokok, gagasan pendukung, tokoh, peristiwa, latar, dan/atau nilai-nilai dalam dan/atau antarteks.",
+        "kompetensi": "",
+        "batasan_catatan": ""
+      },
+      {
+        "no": "Menjelaskan kelogisan hubungan antarperistiwa, antargagasan, dan/atau antarinformasi dalam dan/atau antarteks.",
+        "elemen_materi": "",
+        "sub_elemen": "",
+        "kompetensi": "",
+        "batasan_catatan": ""
+      },
+      {
+        "no": "Memprediksi peristiwa dalam teks.",
+        "elemen_materi": "",
+        "sub_elemen": "",
+        "kompetensi": "",
+        "batasan_catatan": ""
+      },
+      {
+        "no": "Menjelaskan bahasa kias dan citraan yang digunakan dalam teks fiksi.",
+        "elemen_materi": "",
+        "sub_elemen": "",
+        "kompetensi": "",
+        "batasan_catatan": ""
+      },
+      {
+        "no": "3.",
+        "elemen_materi": "Evaluasi dan Apresiasi",
+        "sub_elemen": "Menilai relevansi peristiwa dalam teks dengan kehidupan sehari-hari.",
+        "kompetensi": "",
+        "batasan_catatan": ""
+      },
+      {
+        "no": "Menilai kesesuaian dan/atau keakuratan unsur, kebahasaan, atau isi berdasarkan perbandingan informasi dalam dan/atau antarteks.",
+        "elemen_materi": "",
+        "sub_elemen": "",
+        "kompetensi": "",
+        "batasan_catatan": ""
+      },
+      {
+        "no": "Menyimpulkan respons emosional terhadap unsur teks fiksi.",
+        "elemen_materi": "",
+        "sub_elemen": "",
+        "kompetensi": "",
+        "batasan_catatan": ""
+      }
+    ],
+    "nama_mapel": "Bahasa Indonesia - SMP Sederajat"
+  },
+  {
+    "slug": "matematika",
+    "judul_halaman": "Kerangka Asesmen Tes Kemampuan Akademik Jenjang SMP/MTs/ Sederajat",
+    "jenjang": "SMP",
+    "kategori": "Mata Pelajaran Wajib",
+    "sumber_url": "https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/?jenis=mata-pelajaran-wajib&mapel=matematika",
+    "file_markdown": "kerangka/smp/matematika.md",
+    "definisi": "Sebagaimana TKA Matematika SD/MI/sederajat, TKA Matematika SMP/MTs/sederajat juga mengukur kemampuan murid dalam memahami fakta, konsep, prinsip, dan prosedur matematika, serta kemampuan mereka dalam menerapkan pengetahuan matematika untuk menyelesaikan masalah (*problem solving*).",
+    "muatan": "Muatan TKA Matematika SMP/MTs/sederajat merujuk pada elemen kurikulum atau materi matematika yang dipelajari murid yang ada pada Kurikulum 2013 dan Kurikulum Merdeka. Elemen ini meliputi:\n\n- bilangan,\n- aljabar,\n- geometri dan pengukuran, serta\n- data dan peluang.\nPenggunaan logika matematika diintegrasikan langsung dengan elemen matematika yang tertera dalam kurikulum. Pengetahuan matematika diukur melalui permasalahan dalam konteks matematika dan permasalahan dalam konteks keseharian yang dapat meliputi kejadian atau situasi di lingkup personal, keluarga, atau lingkungan sekitar yang bersifat lokal.",
+    "kompetensi": "| **Level** | **Level Kognitif** | **Proses Berpikir** | **Deskripsi Proses Berpikir** |\n| --- | --- | --- | --- |\n| 1 | Pengetahuan dan Pemahaman (*Knowing and **Understanding*) | Menghitung | Melakukan perhitungan berdasarkan prosedur yang mencakup operasi hitung aritmatika (+, -, ×, ÷, atau kombinasinya), operasi aljabar, atau operasi matematika lainnya. |\n| Memahami informasi | Memahami informasi dari grafik fungsi, tabel, diagram, infografis, atau bentuk visual lainnya. |  |  |\n| Mengelompokkan | Mengelompokkan objek berdasarkan fakta, konsep, dan prinsip matematika dalam cakupan sub-elemen. |  |  |\n| Mengidentifikasi | Melakukan identifikasi terhadap objek menggunakan konsep, fakta, dan prinsip matematika dalam cakupan sub-elemen. |  |  |\n| 2 | Aplikasi (*Applying*) | Memodelkan | Memodelkan permasalahan kontekstual terkait cakupan sub-elemen ke dalam kalimat matematika. |\n| Mengaplikasikan | Mengaplikasikan strategi dan operasi matematika (berupa operasi hitung, operasi aljabar, atau bentuk operasi lainnya) untuk menyelesaikan permasalahan yang melibatkan konsep dan prosedur matematis yang familiar dan rutin. |  |  |\n| Menginterpretasikan | Memahami dan menjelaskan makna dari berbagai situasi, kejadian, pernyataan, representasi, atau masalah matematika. |  |  |\n| 3 | Penalaran (*Reasoning*) | Menganalisis | Menentukan, menjelaskan, dan menggunakan hubungan beberapa konsep, fakta, prinsip, atau prosedur matematika dalam cakupan sub-elemen. |\n| Memecahkan masalah | Mengaitkan beberapa konsep, fakta, prinsip, prosedur, dan representasi matematika dalam cakupan sub- elemen, untuk menyelesaikan permasalahan dalam situasi baru atau konteks yang tidak rutin. |  |  |\n| Mengevaluasi | Mengevaluasi alternatif strategi dan solusi dari suatu pemecahan masalah. |  |  |\n| Menyimpulkan | Menarik kesimpulan yang valid dari informasi, data, atau bukti yang diberikan menggunakan konsep, fakta, prinsip, dan prosedur matematika dalam cakupan sub-elemen. |  |  |\n| Melakukan generalisasi | Menyusun pernyataan matematis yang menggambarkan hubungan yang lebih umum terkait konsep, fakta, prinsip, dan prosedur dalam cakupan sub-elemen |  |  |",
+    "jumlah_baris_matriks": 10,
+    "matriks_asesmen": [
+      {
+        "no": "1.",
+        "elemen_materi": "Bilangan",
+        "sub_elemen": "Bilangan Real",
+        "kompetensi": "Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait cakupan sub-elemen berikut: \n• Perbandingan dan sifat-sifat bilangan;\n• Operasi aritmetika pada bilangan;\n• Estimasi/ perkiraan hasil perhitungan;\n• Faktorisasi prima bilangan asli;\n• Rasio (skala, proporsi, dan laju perubahan);\n• Perbandingan senilai dan berbalik nilai.",
+        "batasan_catatan": "Bilangan mencakup bilangan bulat, bilangan rasional dan irasional, bilangan berpangkat bulat, bilangan akar, dan bilangan dalam notasi ilmiah"
+      },
+      {
+        "no": "2.",
+        "elemen_materi": "Aljabar",
+        "sub_elemen": "Persamaan dan Pertidaksamaan Linier",
+        "kompetensi": "Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait cakupan sub-elemen berikut:\n• Persamaan linear satu variabel;\n• Pertidaksamaan linear satu variabel; \n• Sistem persamaan linear dua variabel.",
+        "batasan_catatan": ""
+      },
+      {
+        "no": "Bentuk Aljabar",
+        "elemen_materi": "Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait cakupan sub-elemen berikut: \n• Bentuk aljabar dan sifat-sifat operasinya (komutatif, asosiatif, dan distributif).",
+        "sub_elemen": "",
+        "kompetensi": "",
+        "batasan_catatan": ""
+      },
+      {
+        "no": "Fungsi",
+        "elemen_materi": "Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait cakupan sub-elemen berikut:\n• Relasi dan fungsi (domain, kodomain, *range*), serta penyajiannya.",
+        "sub_elemen": "",
+        "kompetensi": "",
+        "batasan_catatan": ""
+      },
+      {
+        "no": "Barisan dan Deret",
+        "elemen_materi": "Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait cakupan sub-elemen berikut: \n• Barisan berhingga bilangan;\n• Deret berhingga bilangan.",
+        "sub_elemen": "",
+        "kompetensi": "",
+        "batasan_catatan": ""
+      },
+      {
+        "no": "3.",
+        "elemen_materi": "Geometri dan Pengukuran",
+        "sub_elemen": "Objek Geometri",
+        "kompetensi": "Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait cakupan sub-elemen berikut:\n• Hubungan antar- sudut yang terbentuk oleh dua garis yang berpotongan, dan oleh dua garis sejajar yang dipotong suatu garis transversal (termasuk penentuan besar sudut dalam segitiga); \n• Teorema Pythagoras. \n• Kekongruenan dan kesebangunan bangun datar;\n• Jaring-jaring bangun ruang (prisma, tabung, limas dan kerucut).",
+        "batasan_catatan": ""
+      },
+      {
+        "no": "Transformasi Geometri",
+        "elemen_materi": "Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait cakupan sub-elemen berikut:\n• Transformasi tunggal (refleksi, translasi, rotasi, dan dilatasi) terhadap titik, garis, dan bangun datar pada bidang.",
+        "sub_elemen": "",
+        "kompetensi": "",
+        "batasan_catatan": ""
+      },
+      {
+        "no": "Pengukuran",
+        "elemen_materi": "Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait cakupan sub-elemen berikut:\n• Keliling dan luas bangun datar (daerah segi banyak dan daerah lingkaran, serta daerah gabungannya);\n• Volume bangun ruang (prisma, limas, dan bola).",
+        "sub_elemen": "",
+        "kompetensi": "",
+        "batasan_catatan": ""
+      },
+      {
+        "no": "4.",
+        "elemen_materi": "Data dan Peluang",
+        "sub_elemen": "Data",
+        "kompetensi": "Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait cakupan sub-elemen berikut:\n• Perumusan pertanyaan untuk mendapatkan data, serta penyajian, dan peginterpretasian data;\n• Penentuan dan penaksiran rerata (mean), median, modus, dan jangkauan (range) dari data;\n• Perbandingan ukuran pemusatan dan ukuran penyebaran beberapa kelompok data.",
+        "batasan_catatan": "Penyajian data meliputi: diagram batang, diagram garis, diagram lingkaran, dan tabel"
+      },
+      {
+        "no": "Peluang",
+        "elemen_materi": "Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait cakupan sub-elemen berikut:\n• Peluang dan frekuensi relatif dari kejadian tunggal.",
+        "sub_elemen": "",
+        "kompetensi": "",
+        "batasan_catatan": ""
+      }
+    ],
+    "nama_mapel": "Matematika - SMP Sederajat"
+  }
+]

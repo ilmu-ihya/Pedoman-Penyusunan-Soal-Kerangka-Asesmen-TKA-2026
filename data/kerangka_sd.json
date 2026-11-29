@@ -1,0 +1,137 @@
+[
+  {
+    "slug": "bahasa-indonesia",
+    "judul_halaman": "Kerangka Asesmen Tes Kemampuan Akademik Jenjang SD/MI/Sederajat",
+    "jenjang": "SD",
+    "kategori": "Mata Pelajaran Wajib",
+    "sumber_url": "https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/?jenis=mata-pelajaran-wajib&mapel=bahasa-indonesia",
+    "file_markdown": "kerangka/sd/bahasa-indonesia.md",
+    "definisi": "TKA Bahasa Indonesia SD/MI/sederajat difokuskan pada salah satu keterampilan berbahasa, yakni membaca. Membaca dipilih sebagai fokus karena merupakan keterampilan yang menjadi fondasi untuk terus belajar dan bekerja pada era teknologi yang berubah dan berkembang sangat cepat.",
+    "muatan": "Keterampilan membaca diujikan pada dua jenis teks, yaitu teks informasi dan teks fiksi.\n\n- Teks informasi merupakan teks yang berisi fakta sederhana dari berbagai bidang atau topik serta berskala lokal dan nasional.\n- Teks fiksi merupakan cerita rekaan yang dapat berupa fantasi atau faktual (sejarah/biografi) dengan latar cerita konkret, tokoh berkarakter datar, konflik tunggal dengan penyelesaian tertutup, alur maju, dan sudut pandang orang pertama.\n\nTeks yang digunakan TKA memiliki karakteristik kosakata, kalimat, dan wacana sebagai berikut.\n\n- Karakteristik kosakata: kata dasar, kata berimbuhan, kata konkret, dominan makna denotatif, makna konotatif konteks terbatas.\n- Karakteristik kalimat: jumlah kata 3–7 per kalimat, pola kalimat dasar SPOK, struktur bahasa tulis bercampur bahasa lisan terbatas.\n- Karakteristik wacana: kohesi pengacuan/referensi, konjungsi antarparagraf penambahan/penjelasan; panjang teks 150–200 kata (kecuali teks puisi).",
+    "kompetensi": "Aspek keterampilan membaca yang diukur adalah:\n\n- Mengidentifikasi informasi tersurat dalam teks.\n- Menyusun ulang, mengelompokkan, membuat ikhtisar, dan menyajikan kembali informasi tersurat dalam teks.\n- Mengidentifikasi dan menyimpulkan informasi tersirat dalam teks.\n- Menilai gagasan, fakta, atau opini dalam teks.\n- Menanggapi isi teks, merefleksi diri dengan tokoh atau kejadian, dan menanggapi bahasa penulis dalam teks.\n\nAspek-aspek tersebut dikelompokkan ke dalam tiga kompetensi, yaitu:\n\n- Pemahaman tekstual, yaitu kemampuan untuk memahami informasi yang dikemukakan secara eksplisit, mengelompokkan, menyusun ulang, dan menyajikan kembali informasi secara eksplisit dari teks.\n- Pemahaman inferensial, yaitu kemampuan untuk menarik kesimpulan berdasarkan informasi yang tersirat dalam teks.\n- Evaluasi dan apresiasi, yaitu kemampuan untuk membuat penilaian terhadap ide, menanggapi teks secara emosional dan estetis dengan mempertimbangkan dampaknya terhadap perasaan, imajinasi, serta penggunaan bahasa oleh penulis.",
+    "jumlah_baris_matriks": 10,
+    "matriks_asesmen": [
+      {
+        "no": "1.",
+        "elemen_materi": "Pemahaman Tekstual",
+        "sub_elemen": "Mengidentifikasi penggunaan kosakata umum dan khusus dalam berbagai bidang.",
+        "kompetensi": "",
+        "batasan_catatan": ""
+      },
+      {
+        "no": "Mengidentifikasi objek berdasarkan kosakata yang digunakan dalam teks fiksi atau nonfiksi.",
+        "elemen_materi": "",
+        "sub_elemen": "",
+        "kompetensi": "",
+        "batasan_catatan": ""
+      },
+      {
+        "no": "Menyusun kembali informasi dari teks dalam bentuk ikhtisar/bagan.",
+        "elemen_materi": "",
+        "sub_elemen": "",
+        "kompetensi": "",
+        "batasan_catatan": ""
+      },
+      {
+        "no": "Mengidentifikasi informasi tersurat dalam teks.",
+        "elemen_materi": "",
+        "sub_elemen": "",
+        "kompetensi": "",
+        "batasan_catatan": ""
+      },
+      {
+        "no": "2.",
+        "elemen_materi": "Pemahaman Inferensial",
+        "sub_elemen": "Menyimpulkan ide pokok, gagasan pendukung, amanat, tokoh, peristiwa, dan/atau nilai-nilai dalam teks.",
+        "kompetensi": "",
+        "batasan_catatan": ""
+      },
+      {
+        "no": "Menyimpulkan perubahan sederhana pada objek, karakter, dan/atau latar dalam teks fiksi atau nonfiksi.",
+        "elemen_materi": "",
+        "sub_elemen": "",
+        "kompetensi": "",
+        "batasan_catatan": ""
+      },
+      {
+        "no": "Menjelaskan makna ungkapan yang digunakan dalam teks.",
+        "elemen_materi": "",
+        "sub_elemen": "",
+        "kompetensi": "",
+        "batasan_catatan": ""
+      },
+      {
+        "no": "3.",
+        "elemen_materi": "Evaluasi dan Apresiasi",
+        "sub_elemen": "Menilai relevansi peristiwa dalam teks dengan kehidupan sehari-hari berdasarkan pengalaman atau pengetahuan pribadi.",
+        "kompetensi": "",
+        "batasan_catatan": ""
+      },
+      {
+        "no": "Menilai kesesuaian antarunsur dan/atau antarinformasi dalam teks.",
+        "elemen_materi": "",
+        "sub_elemen": "",
+        "kompetensi": "",
+        "batasan_catatan": ""
+      },
+      {
+        "no": "Menyimpulkan respons emosional terhadap unsur teks fiksi.",
+        "elemen_materi": "",
+        "sub_elemen": "",
+        "kompetensi": "",
+        "batasan_catatan": ""
+      }
+    ],
+    "nama_mapel": "Bahasa Indonesia - SD Sederajat"
+  },
+  {
+    "slug": "matematika",
+    "judul_halaman": "Kerangka Asesmen Tes Kemampuan Akademik Jenjang SD/MI/Sederajat",
+    "jenjang": "SD",
+    "kategori": "Mata Pelajaran Wajib",
+    "sumber_url": "https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/?jenis=mata-pelajaran-wajib&mapel=matematika",
+    "file_markdown": "kerangka/sd/matematika.md",
+    "definisi": "TKA Matematika SD/MI/sederajat mengukur kemampuan murid dalam memahami fakta, konsep, prinsip, dan prosedur matematika, serta kemampuan mereka dalam menerapkan pengetahuan matematika untuk menyelesaikan masalah (problem solving).",
+    "muatan": "Muatan TKA Matematika SD/MI/sederajat merujuk pada elemen kurikulum atau materi matematika yang dipelajari murid yang ada pada Kurikulum 2013 dan Kurikulum Merdeka. Elemen ini meliputi:\n\n- Bilangan\n- Geometri dan Pengukuran\n- Data",
+    "kompetensi": "Pengetahuan matematika diukur melalui permasalahan dalam konteks matematika dan permasalahan dalam konteks keseharian yang dapat meliputi kejadian atau situasi di lingkup personal, keluarga, atau lingkungan sekitar.\n\nTes Kemampuan Akademik (TKA) Matematika SD/MI/sederajat mengukur kemampuan matematis sebagai berikut:\n\n- Pengetahuan matematika\n- Representasi matematis\n- Penalaran\n- Pecahan masalah matematis\n- Koneksi matematis",
+    "jumlah_baris_matriks": 5,
+    "matriks_asesmen": [
+      {
+        "no": "1.",
+        "elemen_materi": "Bilangan",
+        "sub_elemen": "Bilangan Rasional",
+        "kompetensi": "Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait cakupan sub-elemen berikut: \n● Pecahan senilai menggunakan gambar dan simbol matematika; \n● Perbandingan dan pengurutan bilangan pecahan; \n● Relasi berbagai bentuk pecahan (pecahan sederhana, desimal, persen); \n● Operasi penjumlahan, pengurangan, perkalian, dan pembagian bilangan cacah; \n● Operasi penjumlahan dan pengurangan bilangan pecahan, serta operasi perkalian dan pembagian bilangan pecahan dengan bilangan asli; \n● Kelipatan, faktor, KPK, dan FPB bilangan asli.",
+        "batasan_catatan": ""
+      },
+      {
+        "no": "2.",
+        "elemen_materi": "Geometri dan Pengukuran",
+        "sub_elemen": "Objek Geometri",
+        "kompetensi": "Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait cakupan sub-elemen berikut: \n● Bentuk bangun datar; \n● Konstruksi bangun ruang dan visualisasi spasial (bagian depan, atas, dan samping).",
+        "batasan_catatan": "Bangun datar mencakup segitiga, segiempat, dan segi banyak \nBangun ruang mencakup kubus, balok, dan gabungannya"
+      },
+      {
+        "no": "Pengukuran",
+        "elemen_materi": "Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait cakupan sub-elemen berikut: \n● Panjang benda menggunakan satuan baku; \n● Hubungan antar-satuan \nBaku panjang (mm, dm, cm, m, \ndam, hm, km); \n● Volume benda menggunakan satuan baku; \n● Hubungan antar-satuan \nbaku volume (ml, dl, cl, l, dal, hl, kl); \n● Berat benda menggunakan satuan baku; \n● Hubungan antar-satuan baku berat (mg, dg, cg, g, dag, hg, kg); \n● Waktu;",
+        "sub_elemen": "",
+        "kompetensi": "",
+        "batasan_catatan": ""
+      },
+      {
+        "no": "",
+        "elemen_materi": "",
+        "sub_elemen": "",
+        "kompetensi": "● Hubungan antar-satuan waktu (detik, menit, jam, hari, pekan, bulan, tahun); \n● Laju perubahan (kecepatan); \n● Keliling dan luas bangun datar (segitiga, segiempat, dan segi banyak); \n● Volume bangun ruang (kubus, \nbalok, dan gabungannya); \n● Besar sudut; \n● Penaksiran ukuran.",
+        "batasan_catatan": ""
+      },
+      {
+        "no": "3.",
+        "elemen_materi": "Data",
+        "sub_elemen": "Penyajian dan Penggunaan Data",
+        "kompetensi": "Memahami, mengaplikasikan, dan bernalar yang lebih tinggi untuk menyelesaikan permasalahan terkait cakupan sub-elemen berikut: \n● Penyajian data (gambar, piktogram, diagram batang, dan tabel frekuensi); \n● Pengambilan informasi dan penggunaan data.",
+        "batasan_catatan": ""
+      }
+    ],
+    "nama_mapel": "Matematika - SD Sederajat"
+  }
+]

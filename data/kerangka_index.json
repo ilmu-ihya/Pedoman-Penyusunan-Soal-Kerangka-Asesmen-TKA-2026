@@ -1,0 +1,694 @@
+{
+  "total_mapel": 76,
+  "ringkasan": {
+    "sd": 2,
+    "smp": 2,
+    "sma": 72
+  },
+  "daftar_mapel": [
+    {
+      "jenjang": "SD",
+      "kategori": "Mata Pelajaran Wajib",
+      "slug": "bahasa-indonesia",
+      "nama_mapel": "Bahasa Indonesia - SD Sederajat",
+      "jumlah_baris_matriks": 10,
+      "file_markdown": "kerangka/sd/bahasa-indonesia.md",
+      "file_json": "data/kerangka_sd.json"
+    },
+    {
+      "jenjang": "SD",
+      "kategori": "Mata Pelajaran Wajib",
+      "slug": "matematika",
+      "nama_mapel": "Matematika - SD Sederajat",
+      "jumlah_baris_matriks": 5,
+      "file_markdown": "kerangka/sd/matematika.md",
+      "file_json": "data/kerangka_sd.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "agribisnis-perikanan-smk-mak",
+      "nama_mapel": "SMK - Agribisnis Perikanan",
+      "jumlah_baris_matriks": 14,
+      "file_markdown": "kerangka/sma/pilihan/agribisnis-perikanan-smk-mak.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "agribisnis-tanaman-smk-mak",
+      "nama_mapel": "SMK - Agribisnis Tanaman",
+      "jumlah_baris_matriks": 12,
+      "file_markdown": "kerangka/sma/pilihan/agribisnis-tanaman-smk-mak.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "agribisnis-ternak-smk-mak",
+      "nama_mapel": "SMK - Agribisnis Ternak",
+      "jumlah_baris_matriks": 11,
+      "file_markdown": "kerangka/sma/pilihan/agribisnis-ternak-smk-mak.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "agriteknologi-pengolahan-hasil-pertanian-smk-mak",
+      "nama_mapel": "SMK - Agriteknologi Pengolahan Hasil Pertanian",
+      "jumlah_baris_matriks": 11,
+      "file_markdown": "kerangka/sma/pilihan/agriteknologi-pengolahan-hasil-pertanian-smk-mak.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "antropologi",
+      "nama_mapel": "Antropologi",
+      "jumlah_baris_matriks": 19,
+      "file_markdown": "kerangka/sma/pilihan/antropologi.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "bahasa-arab",
+      "nama_mapel": "Bahasa Arab",
+      "jumlah_baris_matriks": 8,
+      "file_markdown": "kerangka/sma/pilihan/bahasa-arab.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "bahasa-indonesia-tingkat-lanjut",
+      "nama_mapel": "Bahasa Indonesia Tingkat Lanjut",
+      "jumlah_baris_matriks": 15,
+      "file_markdown": "kerangka/sma/pilihan/bahasa-indonesia-tingkat-lanjut.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "bahasa-inggris-tingkat-lanjut",
+      "nama_mapel": "Bahasa Inggris Tingkat Lanjut",
+      "jumlah_baris_matriks": 0,
+      "file_markdown": "kerangka/sma/pilihan/bahasa-inggris-tingkat-lanjut.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "bahasa-jepang",
+      "nama_mapel": "Bahasa Jepang",
+      "jumlah_baris_matriks": 5,
+      "file_markdown": "kerangka/sma/pilihan/bahasa-jepang.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "bahasa-jerman",
+      "nama_mapel": "Bahasa Jerman",
+      "jumlah_baris_matriks": 8,
+      "file_markdown": "kerangka/sma/pilihan/bahasa-jerman.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "bahasa-korea",
+      "nama_mapel": "Bahasa Korea",
+      "jumlah_baris_matriks": 7,
+      "file_markdown": "kerangka/sma/pilihan/bahasa-korea.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "bahasa-mandarin",
+      "nama_mapel": "Bahasa Mandarin",
+      "jumlah_baris_matriks": 7,
+      "file_markdown": "kerangka/sma/pilihan/bahasa-mandarin.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "bahasa-prancis",
+      "nama_mapel": "Bahasa Prancis",
+      "jumlah_baris_matriks": 5,
+      "file_markdown": "kerangka/sma/pilihan/bahasa-prancis.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "biologi",
+      "nama_mapel": "Biologi",
+      "jumlah_baris_matriks": 13,
+      "file_markdown": "kerangka/sma/pilihan/biologi.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "ekonomi",
+      "nama_mapel": "Ekonomi",
+      "jumlah_baris_matriks": 10,
+      "file_markdown": "kerangka/sma/pilihan/ekonomi.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "fisika",
+      "nama_mapel": "Fisika",
+      "jumlah_baris_matriks": 15,
+      "file_markdown": "kerangka/sma/pilihan/fisika.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "geografi",
+      "nama_mapel": "Geografi",
+      "jumlah_baris_matriks": 17,
+      "file_markdown": "kerangka/sma/pilihan/geografi.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "kehutanan-smk-mak",
+      "nama_mapel": "SMK - Kehutanan",
+      "jumlah_baris_matriks": 11,
+      "file_markdown": "kerangka/sma/pilihan/kehutanan-smk-mak.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "kimia-analisis-smk-mak",
+      "nama_mapel": "SMK - Kimia Analisis",
+      "jumlah_baris_matriks": 15,
+      "file_markdown": "kerangka/sma/pilihan/kimia-analisis-smk-mak.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "kimia",
+      "nama_mapel": "Kimia",
+      "jumlah_baris_matriks": 14,
+      "file_markdown": "kerangka/sma/pilihan/kimia.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "layanan-kesehatan-smk-mak",
+      "nama_mapel": "SMK - Layanan Kesehatan",
+      "jumlah_baris_matriks": 8,
+      "file_markdown": "kerangka/sma/pilihan/layanan-kesehatan-smk-mak.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "matematika-tingkat-lanjut",
+      "nama_mapel": "Matematika Tingkat Lanjut",
+      "jumlah_baris_matriks": 7,
+      "file_markdown": "kerangka/sma/pilihan/matematika-tingkat-lanjut.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "nautika-kapal-niaga-smk-mak",
+      "nama_mapel": "SMK - Nautika Kapal Niaga",
+      "jumlah_baris_matriks": 12,
+      "file_markdown": "kerangka/sma/pilihan/nautika-kapal-niaga-smk-mak.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "nautika-kapal-penangkap-ikan-smk-mak",
+      "nama_mapel": "SMK - Nautika Kapal Penangkap Ikan",
+      "jumlah_baris_matriks": 15,
+      "file_markdown": "kerangka/sma/pilihan/nautika-kapal-penangkap-ikan-smk-mak.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "pekerjaan-sosial-smk-mak",
+      "nama_mapel": "SMK - Pekerjaan Sosial",
+      "jumlah_baris_matriks": 12,
+      "file_markdown": "kerangka/sma/pilihan/pekerjaan-sosial-smk-mak.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "pendidikan-pancasila-dan-kewarganegaraan-pendidikan-pancasila",
+      "nama_mapel": "Pendidikan Pancasila dan Kewarganegaraan",
+      "jumlah_baris_matriks": 4,
+      "file_markdown": "kerangka/sma/pilihan/pendidikan-pancasila-dan-kewarganegaraan-pendidikan-pancasila.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "pengembangan-perangkat-lunak-dan-gim-smk-mak",
+      "nama_mapel": "SMK - Pengembangan Perangkat Lunak dan Gim",
+      "jumlah_baris_matriks": 14,
+      "file_markdown": "kerangka/sma/pilihan/pengembangan-perangkat-lunak-dan-gim-smk-mak.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "produk-atau-projek-kreatif-dan-kewirausahaan-smk-dan-mak",
+      "nama_mapel": "SMK - Produk atau Projek Kreatif dan Kewirausahaan",
+      "jumlah_baris_matriks": 13,
+      "file_markdown": "kerangka/sma/pilihan/produk-atau-projek-kreatif-dan-kewirausahaan-smk-dan-mak.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "sejarah",
+      "nama_mapel": "Sejarah",
+      "jumlah_baris_matriks": 17,
+      "file_markdown": "kerangka/sma/pilihan/sejarah.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "smk-akuntansi-dan-keuangan-lembaga",
+      "nama_mapel": "SMK - Akuntansi dan Keuangan Lembaga",
+      "jumlah_baris_matriks": 11,
+      "file_markdown": "kerangka/sma/pilihan/smk-akuntansi-dan-keuangan-lembaga.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "smk-animasi",
+      "nama_mapel": "SMK - Animasi",
+      "jumlah_baris_matriks": 18,
+      "file_markdown": "kerangka/sma/pilihan/smk-animasi.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "smk-broadcasting-dan-perfilman",
+      "nama_mapel": "SMK - Broadcasting dan Perfilman",
+      "jumlah_baris_matriks": 12,
+      "file_markdown": "kerangka/sma/pilihan/smk-broadcasting-dan-perfilman.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "smk-busana",
+      "nama_mapel": "SMK - Busana",
+      "jumlah_baris_matriks": 19,
+      "file_markdown": "kerangka/sma/pilihan/smk-busana.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "smk-desain-dan-produksi-kriya",
+      "nama_mapel": "SMK - Desain dan Produksi Kriya",
+      "jumlah_baris_matriks": 12,
+      "file_markdown": "kerangka/sma/pilihan/smk-desain-dan-produksi-kriya.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "smk-desain-komunikasi-visual",
+      "nama_mapel": "SMK - Desain Komunikasi Visual",
+      "jumlah_baris_matriks": 12,
+      "file_markdown": "kerangka/sma/pilihan/smk-desain-komunikasi-visual.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "smk-desain-pemodelan-dan-informasi-bangunan",
+      "nama_mapel": "SMK - Desain Pemodelan dan Informasi Bangunan",
+      "jumlah_baris_matriks": 10,
+      "file_markdown": "kerangka/sma/pilihan/smk-desain-pemodelan-dan-informasi-bangunan.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "smk-kecantikan-dan-spa",
+      "nama_mapel": "SMK - Kecantikan dan Spa",
+      "jumlah_baris_matriks": 11,
+      "file_markdown": "kerangka/sma/pilihan/smk-kecantikan-dan-spa.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "smk-konstruksi-dan-perawatan-bangunan-sipil",
+      "nama_mapel": "SMK - Konstruksi dan Perawatan Bangunan Sipil",
+      "jumlah_baris_matriks": 11,
+      "file_markdown": "kerangka/sma/pilihan/smk-konstruksi-dan-perawatan-bangunan-sipil.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "smk-kuliner",
+      "nama_mapel": "SMK - Kuliner",
+      "jumlah_baris_matriks": 11,
+      "file_markdown": "kerangka/sma/pilihan/smk-kuliner.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "smk-manajemen-perkantoran-dan-layanan-bisnis",
+      "nama_mapel": "SMK - Manajemen Perkantoran dan Layanan Bisnis",
+      "jumlah_baris_matriks": 12,
+      "file_markdown": "kerangka/sma/pilihan/smk-manajemen-perkantoran-dan-layanan-bisnis.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "smk-pemasaran",
+      "nama_mapel": "SMK - Pemasaran",
+      "jumlah_baris_matriks": 8,
+      "file_markdown": "kerangka/sma/pilihan/smk-pemasaran.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "smk-perhotelan",
+      "nama_mapel": "SMK - Perhotelan",
+      "jumlah_baris_matriks": 14,
+      "file_markdown": "kerangka/sma/pilihan/smk-perhotelan.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "smk-seni-pertunjukan",
+      "nama_mapel": "SMK - Seni Pertunjukan",
+      "jumlah_baris_matriks": 5,
+      "file_markdown": "kerangka/sma/pilihan/smk-seni-pertunjukan.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "smk-seni-rupa",
+      "nama_mapel": "SMK - Seni Rupa",
+      "jumlah_baris_matriks": 24,
+      "file_markdown": "kerangka/sma/pilihan/smk-seni-rupa.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "smk-teknik-furnitur",
+      "nama_mapel": "SMK - Teknik Furnitur",
+      "jumlah_baris_matriks": 12,
+      "file_markdown": "kerangka/sma/pilihan/smk-teknik-furnitur.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "smk-teknik-konstruksi-dan-perumahan",
+      "nama_mapel": "SMK - Teknik Konstruksi dan Perumahan",
+      "jumlah_baris_matriks": 16,
+      "file_markdown": "kerangka/sma/pilihan/smk-teknik-konstruksi-dan-perumahan.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "smk-teknik-mesin",
+      "nama_mapel": "SMK - Teknik Mesin",
+      "jumlah_baris_matriks": 16,
+      "file_markdown": "kerangka/sma/pilihan/smk-teknik-mesin.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "smk-teknik-otomotif",
+      "nama_mapel": "SMK - Teknik Otomotif",
+      "jumlah_baris_matriks": 12,
+      "file_markdown": "kerangka/sma/pilihan/smk-teknik-otomotif.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "smk-usaha-layanan-pariwisata",
+      "nama_mapel": "SMK - Usaha Layanan Pariwisata",
+      "jumlah_baris_matriks": 11,
+      "file_markdown": "kerangka/sma/pilihan/smk-usaha-layanan-pariwisata.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "sosiologi",
+      "nama_mapel": "Sosiologi",
+      "jumlah_baris_matriks": 12,
+      "file_markdown": "kerangka/sma/pilihan/sosiologi.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "teknik-elektronika-smk-mak",
+      "nama_mapel": "SMK - Teknik Elektronika",
+      "jumlah_baris_matriks": 15,
+      "file_markdown": "kerangka/sma/pilihan/teknik-elektronika-smk-mak.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "teknik-energi-terbarukan-smk-mak",
+      "nama_mapel": "SMK - Teknik Energi Terbarukan",
+      "jumlah_baris_matriks": 7,
+      "file_markdown": "kerangka/sma/pilihan/teknik-energi-terbarukan-smk-mak.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "teknik-geologi-pertambangan-smk-mak",
+      "nama_mapel": "SMK - Teknik Geologi Pertambangan",
+      "jumlah_baris_matriks": 14,
+      "file_markdown": "kerangka/sma/pilihan/teknik-geologi-pertambangan-smk-mak.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "teknik-geospasial-smk-mak",
+      "nama_mapel": "SMK - Teknik Geospasial",
+      "jumlah_baris_matriks": 10,
+      "file_markdown": "kerangka/sma/pilihan/teknik-geospasial-smk-mak.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "teknik-jaringan-komputer-dan-telekomunikasi-smk-mak",
+      "nama_mapel": "SMK - Teknik Jaringan Komputer dan Telekomunikasi",
+      "jumlah_baris_matriks": 9,
+      "file_markdown": "kerangka/sma/pilihan/teknik-jaringan-komputer-dan-telekomunikasi-smk-mak.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "teknik-ketenagalistrikan-smk-mak",
+      "nama_mapel": "SMK - Teknik Ketenagalistrikan",
+      "jumlah_baris_matriks": 15,
+      "file_markdown": "kerangka/sma/pilihan/teknik-ketenagalistrikan-smk-mak.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "teknik-kimia-industri-smk-mak",
+      "nama_mapel": "SMK - Teknik Kimia Industri",
+      "jumlah_baris_matriks": 10,
+      "file_markdown": "kerangka/sma/pilihan/teknik-kimia-industri-smk-mak.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "teknik-konstruksi-kapal-smk-mak",
+      "nama_mapel": "SMK - Teknik Konstruksi Kapal",
+      "jumlah_baris_matriks": 8,
+      "file_markdown": "kerangka/sma/pilihan/teknik-konstruksi-kapal-smk-mak.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "teknik-laboratorium-medik-smk-mak",
+      "nama_mapel": "SMK - Teknik Laboratorium Medik",
+      "jumlah_baris_matriks": 14,
+      "file_markdown": "kerangka/sma/pilihan/teknik-laboratorium-medik-smk-mak.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "teknik-logistik-smk-mak",
+      "nama_mapel": "SMK - Teknik Logistik",
+      "jumlah_baris_matriks": 8,
+      "file_markdown": "kerangka/sma/pilihan/teknik-logistik-smk-mak.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "teknik-pengelasan-dan-fabrikasi-logam-smk-mak",
+      "nama_mapel": "SMK - Teknik Pengelasan dan Fabrikasi Logam",
+      "jumlah_baris_matriks": 10,
+      "file_markdown": "kerangka/sma/pilihan/teknik-pengelasan-dan-fabrikasi-logam-smk-mak.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "teknik-perawatan-gedung-smk-mak",
+      "nama_mapel": "SMK - Teknik Perawatan Gedung",
+      "jumlah_baris_matriks": 25,
+      "file_markdown": "kerangka/sma/pilihan/teknik-perawatan-gedung-smk-mak.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "teknik-perminyakan-smk-mak",
+      "nama_mapel": "SMK - Teknik Perminyakan",
+      "jumlah_baris_matriks": 11,
+      "file_markdown": "kerangka/sma/pilihan/teknik-perminyakan-smk-mak.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "teknik-pesawat-udara-smk-mak",
+      "nama_mapel": "SMK - Teknik Pesawat Udara",
+      "jumlah_baris_matriks": 12,
+      "file_markdown": "kerangka/sma/pilihan/teknik-pesawat-udara-smk-mak.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "teknik-tekstil-smk-mak",
+      "nama_mapel": "SMK - Teknik Tekstil",
+      "jumlah_baris_matriks": 14,
+      "file_markdown": "kerangka/sma/pilihan/teknik-tekstil-smk-mak.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "teknika-kapal-niaga-smk-mak",
+      "nama_mapel": "SMK - Teknika Kapal Niaga",
+      "jumlah_baris_matriks": 9,
+      "file_markdown": "kerangka/sma/pilihan/teknika-kapal-niaga-smk-mak.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "teknika-kapal-penangkap-ikan-smk-mak",
+      "nama_mapel": "SMK - Teknika Kapal Penangkap Ikan",
+      "jumlah_baris_matriks": 18,
+      "file_markdown": "kerangka/sma/pilihan/teknika-kapal-penangkap-ikan-smk-mak.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "teknologi-farmasi-smk-mak",
+      "nama_mapel": "SMK - Teknologi Farmasi",
+      "jumlah_baris_matriks": 10,
+      "file_markdown": "kerangka/sma/pilihan/teknologi-farmasi-smk-mak.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Pilihan",
+      "slug": "usaha-pertanian-terpadu-smk-mak",
+      "nama_mapel": "SMK - Usaha Pertanian Terpadu",
+      "jumlah_baris_matriks": 13,
+      "file_markdown": "kerangka/sma/pilihan/usaha-pertanian-terpadu-smk-mak.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Wajib",
+      "slug": "bahasa-indonesia",
+      "nama_mapel": "Bahasa Indonesia",
+      "jumlah_baris_matriks": 11,
+      "file_markdown": "kerangka/sma/wajib/bahasa-indonesia.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Wajib",
+      "slug": "bahasa-inggris",
+      "nama_mapel": "Bahasa Inggris",
+      "jumlah_baris_matriks": 17,
+      "file_markdown": "kerangka/sma/wajib/bahasa-inggris.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMA",
+      "kategori": "Mata Pelajaran Wajib",
+      "slug": "matematika",
+      "nama_mapel": "Matematika",
+      "jumlah_baris_matriks": 9,
+      "file_markdown": "kerangka/sma/wajib/matematika.md",
+      "file_json": "data/kerangka_sma.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kategori": "Mata Pelajaran Wajib",
+      "slug": "bahasa-indonesia",
+      "nama_mapel": "Bahasa Indonesia - SMP Sederajat",
+      "jumlah_baris_matriks": 11,
+      "file_markdown": "kerangka/smp/bahasa-indonesia.md",
+      "file_json": "data/kerangka_smp.json"
+    },
+    {
+      "jenjang": "SMP",
+      "kategori": "Mata Pelajaran Wajib",
+      "slug": "matematika",
+      "nama_mapel": "Matematika - SMP Sederajat",
+      "jumlah_baris_matriks": 10,
+      "file_markdown": "kerangka/smp/matematika.md",
+      "file_json": "data/kerangka_smp.json"
+    }
+  ]
+}

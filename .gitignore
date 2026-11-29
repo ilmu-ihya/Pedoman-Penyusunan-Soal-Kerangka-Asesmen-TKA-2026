@@ -1,0 +1,9 @@
+# Skrip internal (tidak perlu diunggah ke GitHub)
+scripts/
+*.py
+__pycache__/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
